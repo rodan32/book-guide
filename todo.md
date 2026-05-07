@@ -17,7 +17,7 @@
 - [x] Ensure responsive layout, keyboard focus states, high contrast, and large accessible text.
 - [x] Add or update Vitest coverage for literary data, search, and router behavior.
 - [x] Run type checks, tests, and build validation successfully.
-- [ ] Save a final checkpoint after completed implementation.
+- [x] Save a final checkpoint after completed implementation.
 - [ ] Deploy the site after checkpoint is ready.
 - [ ] Deliver deployed URL and concise implementation summary.
 
@@ -32,3 +32,7 @@ The approved style is **editorial_magazine**: minimalist cream background, massi
 - [x] Add coverage or validation for category-specific search result href behavior and book-page tab activation from URL hash.
 - [x] Add pure validation coverage proving book guide tab selection initializes from URL hashes and maps #characters, #places, #plot, and #relationships correctly.
 - [x] Add a component-level Vitest test proving BookGuide initializes its active tab from window.location.hash and updates from hashchange events for category hashes.
+- [ ] Deploy the checkpointed site with public visibility as confirmed by the user.
+- [ ] Create a public GitHub repository named book-guide.
+- [ ] Push the completed project code to the public book-guide GitHub repository.
+- [ ] Verify the deployed public site URL and GitHub repository URL before final delivery.
